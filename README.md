@@ -1,7 +1,7 @@
 <h1 align="center">
     <br>
     <a href="https://apphold.org">
-        <img src="https://raw.githubusercontent.com/alextselegidis/apphold/develop/logo.png" alt="Apphold" width="150">
+        <img src="https://raw.githubusercontent.com/alextselegidis/apphold/main/logo.png" alt="Apphold" width="150">
     </a>
     <br>
     Apphold Docker
