@@ -21,6 +21,12 @@
 </p>
 
 <p align="center">
+  <a href="https://apphold.org/services/managed-hosting/">
+    <img alt="Deploy with Managed Hosting" src="https://raw.githubusercontent.com/alextselegidis/apphold/main/.github/deploy-button.svg" height="32">
+  </a>
+</p>
+
+<p align="center">
   <a href="#about">About</a> •
   <a href="#features">Features</a> •
   <a href="#setup">Setup</a> •
